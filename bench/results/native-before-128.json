@@ -1,0 +1,81 @@
+{
+  "library_sha256": "6f484aa85a67711e4adf23aeb20e5578bbb7d1f46d0c227b73d6f27e944dc727",
+  "count": 124,
+  "samples": [
+    {
+      "build_ms": 2.0321,
+      "search_ms": 2.7365
+    },
+    {
+      "build_ms": 2.1575,
+      "search_ms": 4.6881
+    },
+    {
+      "build_ms": 2.0509,
+      "search_ms": 2.6306
+    },
+    {
+      "build_ms": 2.0062,
+      "search_ms": 2.6073
+    },
+    {
+      "build_ms": 2.0135,
+      "search_ms": 2.5911
+    }
+  ],
+  "official": [
+    {
+      "rowwise": false,
+      "samples": [
+        {
+          "build_ms": 1.4333,
+          "search_ms": 1.9641
+        },
+        {
+          "build_ms": 1.4979,
+          "search_ms": 1.9641
+        },
+        {
+          "build_ms": 1.431,
+          "search_ms": 1.9485
+        },
+        {
+          "build_ms": 1.4566,
+          "search_ms": 1.9594
+        },
+        {
+          "build_ms": 1.4195,
+          "search_ms": 1.9491
+        }
+      ]
+    },
+    {
+      "rowwise": true,
+      "samples": [
+        {
+          "build_ms": 2.0891,
+          "search_ms": 1.9755
+        },
+        {
+          "build_ms": 2.3366,
+          "search_ms": 1.9458
+        },
+        {
+          "build_ms": 2.137,
+          "search_ms": 1.9684
+        },
+        {
+          "build_ms": 2.1462,
+          "search_ms": 1.9443
+        },
+        {
+          "build_ms": 2.1164,
+          "search_ms": 2.0657
+        }
+      ]
+    }
+  ],
+  "note": "ctypes timings include ctypes/error-check/result-copy overhead; official direct Index timings exclude SemHash preprocessing/canonical selection",
+  "graph_sha256": "8e59920994b8df0c664ecaace70b6d781d093fcc4bfea2c43ebb8fa765663e3f",
+  "nearest_sha256": "a30867d5ee418cbe06213514cf9420688a37581ea8f67559000c5fa28ba71177"
+}

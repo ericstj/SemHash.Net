@@ -1,0 +1,1476 @@
+{
+  "timestamp_utc": "2026-12-11T20:53:46.566604+00:00",
+  "cpu": "Intel Core i7-13800H",
+  "os": "Windows-11-10.0.26300-SP0",
+  "seed": 20261211,
+  "dimension": 64,
+  "threshold": 0.9,
+  "warmups": 2,
+  "repetitions": 7,
+  "metadata": {
+    "python": {
+      "runtime": "3.12.10",
+      "versions": {
+        "numpy": "2.5.5",
+        "vicinity": "0.4.6",
+        "usearch": "2.26.6",
+        "pyversity": "0.2.0"
+      },
+      "semhash_commit": "c9fb22432be95adfc471964c59dcf2ce7fe07dfd",
+      "semhash_default_model": "minishlab/blink-8M-int8",
+      "upstream_default_storage": "ScalarKind.BF16",
+      "uses_numkong": false,
+      "uses_openmp": false,
+      "native_kernel": "serial",
+      "numerical_threadpools": [
+        {
+          "internal_api": "openblas",
+          "version": "0.3.34.237.2",
+          "num_threads": 1,
+          "architecture": "Haswell"
+        }
+      ]
+    },
+    "dotnet": {
+      "runtime": ".NET 10.0.16",
+      "architecture": "X64",
+      "logical_processors": 20,
+      "thread_policy": "Serial managed operations and native C ABI calls; workstation GC; tiered compilation disabled",
+      "native_kernel": "USEARCH 2.26.6, USEARCH_USE_NUMKONG=OFF",
+      "hnsw_assembly_version": "0.1.4.0"
+    }
+  },
+  "assembly_sha256": {
+    "SemHash.Comparison.dll": "caaef7d41cab0e3a8784bb7347c0b6827433da2ed5e1fa5e1fca1bb184589fe3",
+    "SemHash.Net.dll": "31c8141da2c758b0c8cefa1b8a41fa6eb52f003f21a424b20dfb466f96e4ddd7",
+    "SemHash.USearch.dll": "5f66cadbe810f420b7a897c624507fb647398e6f3ab997e8e60bfe14160c1af6",
+    "SemHash.Hnsw.dll": "587f2821a2c597ba90717fa3cd1516016364a97efbed60b14676113307018e64",
+    "Hnsw.Net.dll": "de99f850d6590ac5fcc13d3138097583748120c61145e93c16b6a2d993f69c43",
+    "runtimes/win-x64/native/libusearch_c.dll": "0b2ab2353f484ecc7b56cfd3563c34271841a84c7e1e820707d56bf3591ac025"
+  },
+  "input_sha256": "3abbadabb9d7850b0afa49ec6da89a5180e8547d6573709e0acbe951bbd8f805",
+  "summary": [
+    {
+      "runtime": "python",
+      "backend": "basic",
+      "count": 128,
+      "query_count": 64,
+      "self_selected": 32,
+      "cross_selected": 32,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 1.0
+      },
+      "stages": {
+        "build": {
+          "median_ms": 0.3959,
+          "p95_ms": 0.41989,
+          "records_per_second": 323313.9681737813
+        },
+        "self": {
+          "median_ms": 1.6431,
+          "p95_ms": 1.7771899999999998,
+          "records_per_second": 77901.52760026779
+        },
+        "cross": {
+          "median_ms": 1.6,
+          "p95_ms": 1.9725899999999998,
+          "records_per_second": 40000.0
+        }
+      }
+    },
+    {
+      "runtime": "python",
+      "backend": "usearch",
+      "count": 128,
+      "query_count": 64,
+      "self_selected": 32,
+      "cross_selected": 32,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 1.0
+      },
+      "stages": {
+        "build": {
+          "median_ms": 1.7048,
+          "p95_ms": 1.7941699999999998,
+          "records_per_second": 75082.12106992022
+        },
+        "self": {
+          "median_ms": 3.5062,
+          "p95_ms": 3.92929,
+          "records_per_second": 36506.75945468028
+        },
+        "cross": {
+          "median_ms": 2.5066,
+          "p95_ms": 2.60447,
+          "records_per_second": 25532.593951966806
+        }
+      }
+    },
+    {
+      "runtime": "python",
+      "backend": "basic",
+      "count": 512,
+      "query_count": 256,
+      "self_selected": 128,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 1.0
+      },
+      "stages": {
+        "build": {
+          "median_ms": 1.0403,
+          "p95_ms": 1.1989899999999998,
+          "records_per_second": 492165.7214265116
+        },
+        "self": {
+          "median_ms": 6.8517,
+          "p95_ms": 7.856299999999999,
+          "records_per_second": 74725.98041361998
+        },
+        "cross": {
+          "median_ms": 6.4292,
+          "p95_ms": 6.61298,
+          "records_per_second": 39818.32887451005
+        }
+      }
+    },
+    {
+      "runtime": "python",
+      "backend": "usearch",
+      "count": 512,
+      "query_count": 256,
+      "self_selected": 128,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 0.990625
+      },
+      "stages": {
+        "build": {
+          "median_ms": 17.4542,
+          "p95_ms": 17.968999999999998,
+          "records_per_second": 29333.913900379277
+        },
+        "self": {
+          "median_ms": 22.1107,
+          "p95_ms": 23.05127,
+          "records_per_second": 23156.209437059882
+        },
+        "cross": {
+          "median_ms": 15.7066,
+          "p95_ms": 16.062620000000003,
+          "records_per_second": 16298.880725300192
+        }
+      }
+    },
+    {
+      "runtime": "python",
+      "backend": "basic",
+      "count": 2048,
+      "query_count": 256,
+      "self_selected": 512,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 1.0
+      },
+      "stages": {
+        "build": {
+          "median_ms": 3.8075,
+          "p95_ms": 4.386979999999999,
+          "records_per_second": 537885.7518056467
+        },
+        "self": {
+          "median_ms": 40.5978,
+          "p95_ms": 42.147980000000004,
+          "records_per_second": 50446.083285301174
+        },
+        "cross": {
+          "median_ms": 10.1353,
+          "p95_ms": 10.80048,
+          "records_per_second": 25258.255799039
+        }
+      }
+    },
+    {
+      "runtime": "python",
+      "backend": "usearch",
+      "count": 2048,
+      "query_count": 256,
+      "self_selected": 512,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 1.0
+      },
+      "stages": {
+        "build": {
+          "median_ms": 127.1107,
+          "p95_ms": 131.98127,
+          "records_per_second": 16111.940222184287
+        },
+        "self": {
+          "median_ms": 124.1557,
+          "p95_ms": 135.15922,
+          "records_per_second": 16495.41664216786
+        },
+        "cross": {
+          "median_ms": 22.9534,
+          "p95_ms": 25.470499999999998,
+          "records_per_second": 11153.031794853921
+        }
+      }
+    },
+    {
+      "runtime": "dotnet",
+      "backend": "basic",
+      "count": 128,
+      "query_count": 64,
+      "self_selected": 32,
+      "cross_selected": 32,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": null
+      },
+      "stages": {
+        "build": {
+          "median_ms": 0.14,
+          "p95_ms": 0.19121999999999997,
+          "records_per_second": 914285.7142857142,
+          "median_managed_allocated_bytes": 274736.0
+        },
+        "self": {
+          "median_ms": 0.1216,
+          "p95_ms": 0.12861,
+          "records_per_second": 1052631.5789473683,
+          "median_managed_allocated_bytes": 86272.0
+        },
+        "cross": {
+          "median_ms": 0.1602,
+          "p95_ms": 0.19125999999999999,
+          "records_per_second": 399500.6242197253,
+          "median_managed_allocated_bytes": 138200.0
+        }
+      }
+    },
+    {
+      "runtime": "dotnet",
+      "backend": "usearch",
+      "count": 128,
+      "query_count": 64,
+      "self_selected": 32,
+      "cross_selected": 32,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 1.0
+      },
+      "stages": {
+        "build": {
+          "median_ms": 1.5295,
+          "p95_ms": 1.60166,
+          "records_per_second": 83687.47956848642,
+          "median_managed_allocated_bytes": 311912.0
+        },
+        "self": {
+          "median_ms": 1.9214,
+          "p95_ms": 1.94948,
+          "records_per_second": 66618.09097533049,
+          "median_managed_allocated_bytes": 217704.0
+        },
+        "cross": {
+          "median_ms": 1.0939,
+          "p95_ms": 1.1677899999999999,
+          "records_per_second": 58506.26199835451,
+          "median_managed_allocated_bytes": 199320.0
+        }
+      }
+    },
+    {
+      "runtime": "dotnet",
+      "backend": "hnsw",
+      "count": 128,
+      "query_count": 64,
+      "self_selected": 32,
+      "cross_selected": 32,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 1.0
+      },
+      "stages": {
+        "build": {
+          "median_ms": 25.9211,
+          "p95_ms": 26.71447,
+          "records_per_second": 4938.0620421201265,
+          "median_managed_allocated_bytes": 268871320.0
+        },
+        "self": {
+          "median_ms": 2.4179,
+          "p95_ms": 2.55572,
+          "records_per_second": 52938.50035154473,
+          "median_managed_allocated_bytes": 463720.0
+        },
+        "cross": {
+          "median_ms": 1.2801,
+          "p95_ms": 1.37538,
+          "records_per_second": 49996.09405515194,
+          "median_managed_allocated_bytes": 322328.0
+        }
+      }
+    },
+    {
+      "runtime": "dotnet",
+      "backend": "basic",
+      "count": 512,
+      "query_count": 256,
+      "self_selected": 128,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": null
+      },
+      "stages": {
+        "build": {
+          "median_ms": 0.5056,
+          "p95_ms": 0.57838,
+          "records_per_second": 1012658.2278481012,
+          "median_managed_allocated_bytes": 1109808.0
+        },
+        "self": {
+          "median_ms": 1.5026,
+          "p95_ms": 1.63623,
+          "records_per_second": 340742.71263143886,
+          "median_managed_allocated_bytes": 343216.0
+        },
+        "cross": {
+          "median_ms": 1.7015,
+          "p95_ms": 2.1264699999999994,
+          "records_per_second": 150455.48045841904,
+          "median_managed_allocated_bytes": 556952.0
+        }
+      }
+    },
+    {
+      "runtime": "dotnet",
+      "backend": "usearch",
+      "count": 512,
+      "query_count": 256,
+      "self_selected": 128,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 0.990625
+      },
+      "stages": {
+        "build": {
+          "median_ms": 16.6996,
+          "p95_ms": 17.669159999999998,
+          "records_per_second": 30659.416992023762,
+          "median_managed_allocated_bytes": 1257096.0
+        },
+        "self": {
+          "median_ms": 15.6513,
+          "p95_ms": 16.07852,
+          "records_per_second": 32712.93758345952,
+          "median_managed_allocated_bytes": 868056.0
+        },
+        "cross": {
+          "median_ms": 8.1469,
+          "p95_ms": 9.07357,
+          "records_per_second": 31422.99524972689,
+          "median_managed_allocated_bytes": 807672.0
+        }
+      }
+    },
+    {
+      "runtime": "dotnet",
+      "backend": "hnsw",
+      "count": 512,
+      "query_count": 256,
+      "self_selected": 128,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 1.0
+      },
+      "stages": {
+        "build": {
+          "median_ms": 72.0259,
+          "p95_ms": 74.97834,
+          "records_per_second": 7108.554006267191,
+          "median_managed_allocated_bytes": 270147680.0
+        },
+        "self": {
+          "median_ms": 14.3666,
+          "p95_ms": 15.0822,
+          "records_per_second": 35638.216418637676,
+          "median_managed_allocated_bytes": 1852120.0
+        },
+        "cross": {
+          "median_ms": 7.6174,
+          "p95_ms": 8.220249999999998,
+          "records_per_second": 33607.26757161236,
+          "median_managed_allocated_bytes": 1311608.0
+        }
+      }
+    },
+    {
+      "runtime": "dotnet",
+      "backend": "basic",
+      "count": 2048,
+      "query_count": 256,
+      "self_selected": 512,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": null
+      },
+      "stages": {
+        "build": {
+          "median_ms": 1.6513,
+          "p95_ms": 1.74503,
+          "records_per_second": 1240234.9663901168,
+          "median_managed_allocated_bytes": 4479576.0
+        },
+        "self": {
+          "median_ms": 20.7849,
+          "p95_ms": 23.0657,
+          "records_per_second": 98533.06968039297,
+          "median_managed_allocated_bytes": 1369224.0
+        },
+        "cross": {
+          "median_ms": 4.6761,
+          "p95_ms": 5.10997,
+          "records_per_second": 54746.47676482539,
+          "median_managed_allocated_bytes": 556952.0
+        }
+      }
+    },
+    {
+      "runtime": "dotnet",
+      "backend": "usearch",
+      "count": 2048,
+      "query_count": 256,
+      "self_selected": 512,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 1.0
+      },
+      "stages": {
+        "build": {
+          "median_ms": 112.9388,
+          "p95_ms": 115.23796,
+          "records_per_second": 18133.714896917623,
+          "median_managed_allocated_bytes": 5066720.0
+        },
+        "self": {
+          "median_ms": 102.1387,
+          "p95_ms": 108.94364999999999,
+          "records_per_second": 20051.16571877261,
+          "median_managed_allocated_bytes": 3465680.0
+        },
+        "cross": {
+          "median_ms": 15.2762,
+          "p95_ms": 15.78667,
+          "records_per_second": 16758.094290464905,
+          "median_managed_allocated_bytes": 807672.0
+        }
+      }
+    },
+    {
+      "runtime": "dotnet",
+      "backend": "hnsw",
+      "count": 2048,
+      "query_count": 256,
+      "self_selected": 512,
+      "cross_selected": 128,
+      "quality": {
+        "self_decision_agreement": 1.0,
+        "self_ordered_results_equal": true,
+        "cross_decision_agreement": 1.0,
+        "cross_ordered_results_equal": true,
+        "recall_at_10": 0.99375
+      },
+      "stages": {
+        "build": {
+          "median_ms": 279.9947,
+          "p95_ms": 287.13676,
+          "records_per_second": 7314.424165885996,
+          "median_managed_allocated_bytes": 275278208.0
+        },
+        "self": {
+          "median_ms": 82.4642,
+          "p95_ms": 85.68876999999999,
+          "records_per_second": 24835.01931747352,
+          "median_managed_allocated_bytes": 7397968.0
+        },
+        "cross": {
+          "median_ms": 11.754,
+          "p95_ms": 13.12694,
+          "records_per_second": 21779.81963586864,
+          "median_managed_allocated_bytes": 1311608.0
+        }
+      }
+    }
+  ],
+  "compiled_source_documents": [
+    {
+      "assembly": "SemHash.Comparison",
+      "file": "HnswTopology.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "2249a3641f7adb3275546f32732dcbcec38a9941344f4e5e9836bc773e3d8250"
+    },
+    {
+      "assembly": "SemHash.Comparison",
+      "file": "PhaseProfile.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "c8d18ad09a8ab81c6551804a9b1a19535ec80a88d0a68bd946eda093a6010b9f"
+    },
+    {
+      "assembly": "SemHash.Comparison",
+      "file": "Program.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "cfc9605f9acd9b47ede1d8e89a9127db410433e6d7deeeb1b7111afe306487dd"
+    },
+    {
+      "assembly": "SemHash.Comparison",
+      "file": "SourceProvenance.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "06cdd24bb32ee1b59c45e094348bc2696bd7d49247d14c717e51dcae7581e085"
+    },
+    {
+      "assembly": "SemHash.Net",
+      "file": "Diversification.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "afff7da56750256e77e7b27b9688ebd96dae1981ad2b0989795bd88e4a0508ef"
+    },
+    {
+      "assembly": "SemHash.Net",
+      "file": "IEncoder.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "8fcf9214c88609e409e9a55a5ff204627a209ca0f612780a563e54cc71816d4d"
+    },
+    {
+      "assembly": "SemHash.Net",
+      "file": "IVectorIndex.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "7d3b8f75fbe8b29c0bb54a28305dcaddef9a2ae3bcb8627cc63b3c824ebe04ca"
+    },
+    {
+      "assembly": "SemHash.Net",
+      "file": "RecordKey.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "bf678e3b9c1dd9e9a15b9fd62a0ebb4b9ba3fa448322ed1f7691220c2a140ba0"
+    },
+    {
+      "assembly": "SemHash.Net",
+      "file": "Results.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "d8a78592d7e3611ebdda85056d91f25b508d942c2da75076ba6de5ac4be040cc"
+    },
+    {
+      "assembly": "SemHash.Net",
+      "file": "SemHash.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "322a831623ef7653a9fd6332db603ffc50b17bb0538cff84bef5c8582c7d13c7"
+    },
+    {
+      "assembly": "SemHash.Net",
+      "file": "Vectors.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "87ea5a06a0885030464c0b96e16228e5fa0000f1107ec724bef1b112b36ccf99"
+    },
+    {
+      "assembly": "SemHash.USearch",
+      "file": "USearchBackend.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "e77d3a7587e6f4e11b4d2a8e924498db865e3a6ad6c5a9542916c92e424ae9ec"
+    },
+    {
+      "assembly": "SemHash.Hnsw",
+      "file": "HnswBackend.cs",
+      "algorithm": "8829d00f-11b8-4213-878b-770e8597ac16",
+      "checksum": "43fae390efa92e939ada26622ac0d5da941cf229f83ca0f8e92a0b5a234d1fa3"
+    }
+  ],
+  "native_source_sha256": "e1b18b5ed76143411e9c1e2192da88eac123849f2b17bc988f6f90e7aa621e61",
+  "samples": {
+    "python": [
+      {
+        "backend": "basic",
+        "count": 128,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              0.4061,
+              0.4258,
+              0.3747,
+              0.4035,
+              0.3779,
+              0.3959,
+              0.3629
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              1.6431,
+              1.6431,
+              1.7004,
+              1.6633,
+              1.6354,
+              1.6372,
+              1.8101
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              1.5928,
+              1.593,
+              1.6291,
+              1.6,
+              1.5862,
+              1.6136,
+              2.1198
+            ]
+          }
+        }
+      },
+      {
+        "backend": "usearch",
+        "count": 128,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              1.7451,
+              1.7428,
+              1.7048,
+              1.6941,
+              1.693,
+              1.6999,
+              1.8152
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              3.758,
+              3.4752,
+              3.5835,
+              3.4926,
+              4.0027,
+              3.4702,
+              3.5062
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              2.4935,
+              2.4669,
+              2.5295,
+              2.5274,
+              2.6366,
+              2.5066,
+              2.4787
+            ]
+          }
+        }
+      },
+      {
+        "backend": "basic",
+        "count": 512,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              1.041,
+              0.9759,
+              1.2538,
+              1.0403,
+              1.0711,
+              1.0002,
+              1.0351
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              6.8517,
+              7.654,
+              6.6847,
+              6.7659,
+              6.8021,
+              7.943,
+              7.1644
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              6.2411,
+              6.3606,
+              6.3596,
+              6.6782,
+              6.4292,
+              6.4513,
+              6.4608
+            ]
+          }
+        }
+      },
+      {
+        "backend": "usearch",
+        "count": 512,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              17.4542,
+              18.0524,
+              17.3542,
+              17.7744,
+              17.5121,
+              17.1289,
+              17.262
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              23.072,
+              23.0029,
+              22.4321,
+              21.8109,
+              21.5296,
+              22.1107,
+              21.9419
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              15.8795,
+              15.091,
+              15.4498,
+              15.8019,
+              16.1411,
+              15.5442,
+              15.7066
+            ]
+          }
+        }
+      },
+      {
+        "backend": "basic",
+        "count": 2048,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              3.7744,
+              3.853,
+              3.7764,
+              3.7756,
+              4.0514,
+              3.8075,
+              4.5308
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              40.4299,
+              40.4143,
+              41.3306,
+              42.4652,
+              41.4078,
+              40.5978,
+              40.2498
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              9.9455,
+              10.2647,
+              9.9868,
+              10.8366,
+              10.1353,
+              10.7162,
+              9.835
+            ]
+          }
+        }
+      },
+      {
+        "backend": "usearch",
+        "count": 2048,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              126.918,
+              129.0475,
+              132.5771,
+              126.5534,
+              127.1107,
+              130.591,
+              127.1044
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              137.4205,
+              129.8829,
+              119.7351,
+              120.8384,
+              118.4099,
+              127.2029,
+              124.1557
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              20.9807,
+              21.3893,
+              22.9534,
+              22.2817,
+              25.089,
+              25.634,
+              25.0189
+            ]
+          }
+        }
+      }
+    ],
+    "dotnet": [
+      {
+        "backend": "basic",
+        "count": 128,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              0.14,
+              0.1698,
+              0.1367,
+              0.1383,
+              0.1343,
+              0.1475,
+              0.2004
+            ],
+            "allocated_bytes": [
+              274736,
+              274736,
+              274736,
+              274736,
+              274736,
+              274736,
+              274736
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              0.1208,
+              0.1249,
+              0.1223,
+              0.1302,
+              0.119,
+              0.1216,
+              0.1172
+            ],
+            "allocated_bytes": [
+              86272,
+              86272,
+              86272,
+              86272,
+              86272,
+              86272,
+              86272
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              0.1683,
+              0.2011,
+              0.1606,
+              0.1565,
+              0.1568,
+              0.1549,
+              0.1602
+            ],
+            "allocated_bytes": [
+              138200,
+              138200,
+              138200,
+              138200,
+              138200,
+              138200,
+              138200
+            ]
+          }
+        }
+      },
+      {
+        "backend": "usearch",
+        "count": 128,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              1.6184,
+              1.5295,
+              1.5145,
+              1.52,
+              1.5139,
+              1.5512,
+              1.5626
+            ],
+            "allocated_bytes": [
+              311912,
+              311912,
+              311912,
+              311912,
+              311912,
+              311912,
+              311912
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              1.9214,
+              1.9346,
+              1.9123,
+              1.9093,
+              1.9464,
+              1.9508,
+              1.9107
+            ],
+            "allocated_bytes": [
+              217704,
+              217704,
+              217704,
+              217704,
+              217704,
+              217704,
+              217704
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              1.1938,
+              1.1071,
+              1.0568,
+              1.0436,
+              1.0939,
+              1.1001,
+              1.0455
+            ],
+            "allocated_bytes": [
+              199320,
+              199320,
+              199320,
+              199320,
+              199320,
+              199320,
+              199320
+            ]
+          }
+        }
+      },
+      {
+        "backend": "hnsw",
+        "count": 128,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              26.076,
+              26.251,
+              25.8382,
+              24.6052,
+              24.4409,
+              26.9131,
+              25.9211
+            ],
+            "allocated_bytes": [
+              268871320,
+              268871320,
+              268871320,
+              268871320,
+              268871320,
+              268871320,
+              268871320
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              2.5511,
+              2.4348,
+              2.391,
+              2.4179,
+              2.3191,
+              2.3067,
+              2.5577
+            ],
+            "allocated_bytes": [
+              463720,
+              463720,
+              463720,
+              463720,
+              463720,
+              463720,
+              463720
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              1.2727,
+              1.2801,
+              1.3806,
+              1.2584,
+              1.2503,
+              1.3432,
+              1.3632
+            ],
+            "allocated_bytes": [
+              322328,
+              322328,
+              322328,
+              322328,
+              322328,
+              322328,
+              322328
+            ]
+          }
+        }
+      },
+      {
+        "backend": "basic",
+        "count": 512,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              0.4993,
+              0.586,
+              0.5606,
+              0.5126,
+              0.5024,
+              0.5024,
+              0.5056
+            ],
+            "allocated_bytes": [
+              1109808,
+              1109808,
+              1109808,
+              1109808,
+              1109808,
+              1109808,
+              1109808
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              1.5018,
+              1.6413,
+              1.6244,
+              1.5026,
+              1.4952,
+              1.5093,
+              1.4943
+            ],
+            "allocated_bytes": [
+              343216,
+              343216,
+              343216,
+              343216,
+              343216,
+              343216,
+              343216
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              1.7484,
+              1.7435,
+              1.7015,
+              1.5843,
+              1.6189,
+              1.5906,
+              2.2885
+            ],
+            "allocated_bytes": [
+              556952,
+              556952,
+              556952,
+              556952,
+              556952,
+              556952,
+              556952
+            ]
+          }
+        }
+      },
+      {
+        "backend": "usearch",
+        "count": 512,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              16.8554,
+              16.2238,
+              16.1038,
+              16.1401,
+              17.9427,
+              17.0309,
+              16.6996
+            ],
+            "allocated_bytes": [
+              1257096,
+              1257096,
+              1257096,
+              1257096,
+              1257096,
+              1257096,
+              1257096
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              15.1469,
+              15.6513,
+              15.8984,
+              15.0949,
+              16.1117,
+              16.0011,
+              15.1994
+            ],
+            "allocated_bytes": [
+              868056,
+              868056,
+              868056,
+              868056,
+              868056,
+              868056,
+              868056
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              9.1627,
+              8.0291,
+              8.1469,
+              8.1072,
+              8.2948,
+              7.9835,
+              8.8656
+            ],
+            "allocated_bytes": [
+              807672,
+              807672,
+              807672,
+              807672,
+              807672,
+              807672,
+              807672
+            ]
+          }
+        }
+      },
+      {
+        "backend": "hnsw",
+        "count": 512,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              72.0259,
+              72.1094,
+              74.1844,
+              75.3186,
+              69.3328,
+              68.5223,
+              68.3535
+            ],
+            "allocated_bytes": [
+              270147680,
+              270147680,
+              270147680,
+              270147680,
+              270147680,
+              270147680,
+              270147680
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              14.3666,
+              14.1718,
+              15.228,
+              14.7365,
+              13.9688,
+              14.0668,
+              14.742
+            ],
+            "allocated_bytes": [
+              1852120,
+              1852120,
+              1852120,
+              1852120,
+              1852120,
+              1852120,
+              1852120
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              8.4112,
+              7.7747,
+              7.6451,
+              7.6174,
+              7.4461,
+              7.4703,
+              7.4619
+            ],
+            "allocated_bytes": [
+              1311608,
+              1311608,
+              1311608,
+              1311608,
+              1311608,
+              1311608,
+              1311608
+            ]
+          }
+        }
+      },
+      {
+        "backend": "basic",
+        "count": 2048,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              1.6768,
+              1.6513,
+              1.7248,
+              1.7537,
+              1.6399,
+              1.6472,
+              1.6429
+            ],
+            "allocated_bytes": [
+              4479576,
+              4479576,
+              4479576,
+              4479576,
+              4479576,
+              4479576,
+              4479576
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              20.7849,
+              23.4938,
+              21.1974,
+              22.0668,
+              20.7395,
+              19.2006,
+              20.6156
+            ],
+            "allocated_bytes": [
+              1369224,
+              1369224,
+              1369224,
+              1369224,
+              1369224,
+              1369224,
+              1369224
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              4.6029,
+              5.1916,
+              4.7803,
+              4.6761,
+              4.6032,
+              4.544,
+              4.9195
+            ],
+            "allocated_bytes": [
+              556952,
+              556952,
+              556952,
+              556952,
+              556952,
+              556952,
+              556952
+            ]
+          }
+        }
+      },
+      {
+        "backend": "usearch",
+        "count": 2048,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              112.0491,
+              112.9803,
+              116.1457,
+              110.9377,
+              113.1199,
+              112.9388,
+              110.7258
+            ],
+            "allocated_bytes": [
+              5066720,
+              5066720,
+              5066720,
+              5066720,
+              5066720,
+              5066720,
+              5066720
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              102.1387,
+              104.898,
+              100.7107,
+              100.2979,
+              99.1208,
+              102.3832,
+              110.6775
+            ],
+            "allocated_bytes": [
+              3465680,
+              3465680,
+              3465680,
+              3465680,
+              3465680,
+              3465680,
+              3465680
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              15.8572,
+              14.6377,
+              15.6221,
+              14.3034,
+              15.2762,
+              14.058,
+              15.5376
+            ],
+            "allocated_bytes": [
+              807672,
+              807672,
+              807672,
+              807672,
+              807672,
+              807672,
+              807672
+            ]
+          }
+        }
+      },
+      {
+        "backend": "hnsw",
+        "count": 2048,
+        "stages": {
+          "build": {
+            "milliseconds": [
+              275.8995,
+              286.2731,
+              276.982,
+              273.3371,
+              279.9947,
+              284.0596,
+              287.5069
+            ],
+            "allocated_bytes": [
+              275278360,
+              275278360,
+              275277488,
+              275276768,
+              275278208,
+              275277200,
+              275278208
+            ]
+          },
+          "self": {
+            "milliseconds": [
+              86.3329,
+              82.4642,
+              79.2587,
+              83.649,
+              81.8465,
+              84.1858,
+              81.9889
+            ],
+            "allocated_bytes": [
+              7397968,
+              7397968,
+              7397968,
+              7397968,
+              7397968,
+              7397968,
+              7397968
+            ]
+          },
+          "cross": {
+            "milliseconds": [
+              11.4697,
+              12.7194,
+              11.754,
+              13.3016,
+              11.0163,
+              11.3207,
+              12.4557
+            ],
+            "allocated_bytes": [
+              1311608,
+              1311608,
+              1311608,
+              1311608,
+              1311608,
+              1311608,
+              1311608
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

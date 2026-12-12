@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+artifacts/
+BenchmarkDotNet.Artifacts/
+.upstream/
+.upstream-usearch/
+native-assets/
+.oracle-deps/
+**/__pycache__/
+*.user
+*.suo
+.vs/
+.idea/
+TestResults/
+models/
+*.nupkg
+*.snupkg

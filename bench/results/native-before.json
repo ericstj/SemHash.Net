@@ -1,0 +1,80 @@
+{
+  "library_sha256": "6f484aa85a67711e4adf23aeb20e5578bbb7d1f46d0c227b73d6f27e944dc727",
+  "count": 1982,
+  "samples": [
+    {
+      "build_ms": 158.9738,
+      "search_ms": 157.8375
+    },
+    {
+      "build_ms": 170.1684,
+      "search_ms": 155.869
+    },
+    {
+      "build_ms": 159.3824,
+      "search_ms": 152.3656
+    },
+    {
+      "build_ms": 160.7241,
+      "search_ms": 153.4047
+    },
+    {
+      "build_ms": 157.5763,
+      "search_ms": 157.8359
+    }
+  ],
+  "official": [
+    {
+      "rowwise": false,
+      "samples": [
+        {
+          "build_ms": 112.8445,
+          "search_ms": 100.6219
+        },
+        {
+          "build_ms": 107.6584,
+          "search_ms": 96.9707
+        },
+        {
+          "build_ms": 104.8257,
+          "search_ms": 97.1878
+        },
+        {
+          "build_ms": 110.7261,
+          "search_ms": 96.9338
+        },
+        {
+          "build_ms": 106.2637,
+          "search_ms": 97.0882
+        }
+      ]
+    },
+    {
+      "rowwise": true,
+      "samples": [
+        {
+          "build_ms": 112.8759,
+          "search_ms": 97.9725
+        },
+        {
+          "build_ms": 116.6417,
+          "search_ms": 96.6609
+        },
+        {
+          "build_ms": 112.9128,
+          "search_ms": 96.5399
+        },
+        {
+          "build_ms": 118.7399,
+          "search_ms": 98.8986
+        },
+        {
+          "build_ms": 112.6614,
+          "search_ms": 96.919
+        }
+      ]
+    }
+  ],
+  "note": "ctypes timings include ctypes/error-check/result-copy overhead; official direct Index timings exclude SemHash preprocessing/canonical selection",
+  "nearest_sha256": "021733436b9c0ec03b2938252b4a5f0074e28f5be0bbe36c695c129b647b4e12"
+}

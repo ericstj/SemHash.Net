@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SemHashNet</RootNamespace>
+    <Version>0.1.0</Version>
+    <Authors>ericstj</Authors>
+    <Description>Optional managed Hnsw.Net cosine ANN backend for SemHash.Net.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <EnablePackageValidation>true</EnablePackageValidation>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SemHash.Net\SemHash.Net.csproj" />
+    <PackageReference Include="Hnsw.Net" Condition="'$(HnswNetProject)' == ''" />
+    <ProjectReference Include="$(HnswNetProject)" Condition="'$(HnswNetProject)' != ''" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
+    <None Include="..\..\THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+  <Target Name="RejectLocalHnswPackage" BeforeTargets="GenerateNuspec" Condition="'$(HnswNetProject)' != ''">
+    <Error Text="HnswNetProject is for local validation only. Unset it and rebuild with the published Hnsw.Net dependency before packing." />
+  </Target>
+</Project>

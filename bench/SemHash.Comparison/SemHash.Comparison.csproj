@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+    <TieredCompilation>false</TieredCompilation>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SemHash.Net\SemHash.Net.csproj" />
+    <ProjectReference Include="..\..\src\SemHash.Hnsw\SemHash.Hnsw.csproj" />
+    <ProjectReference Include="..\..\src\SemHash.USearch\SemHash.USearch.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,25 @@
+{
+  "assembly_sha256": "de99f850d6590ac5fcc13d3138097583748120c61145e93c16b6a2d993f69c43",
+  "assembly_version": "0.1.4.0",
+  "input_sha256": "3abbadabb9d7850b0afa49ec6da89a5180e8547d6573709e0acbe951bbd8f805",
+  "tiers": [
+    {
+      "count": 128,
+      "unique_count": 124,
+      "complete_index_sha256": "5b1fc0fa76c898034efeecc437a30f06db0cc94b015fc7d3745bcdc7968080dd",
+      "fitted_and_cross_top100_sha256": "fc1e5f3a80e20bf030ce779eab858018aa378f78b85ccfd7a800d5a7dcd73821"
+    },
+    {
+      "count": 512,
+      "unique_count": 496,
+      "complete_index_sha256": "a9a0d7547620d19be6885cab5e00e4ca9080822d81f08128456ff1d00350e526",
+      "fitted_and_cross_top100_sha256": "4ad541dda7a5b9b9ddf466dfe4a3455ce458f368dc85f3d1c973cc4ed83ae146"
+    },
+    {
+      "count": 2048,
+      "unique_count": 1982,
+      "complete_index_sha256": "a1a4112991d462094b9052a79cb6f78666580fb98847668efd7d77316e350b90",
+      "fitted_and_cross_top100_sha256": "36203b15a4cd2768eb98ef4b8526f5b7d8c509d47634da840f8d29e8d7c61a16"
+    }
+  ]
+}

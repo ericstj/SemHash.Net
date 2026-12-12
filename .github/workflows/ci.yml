@@ -1,0 +1,53 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build-test:
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-22.04
+            rid: linux-x64
+          - os: windows-2022
+            rid: win-x64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - name: Build pinned official native USEARCH
+        shell: pwsh
+        run: ./eng/build-native.ps1
+      - run: dotnet restore SemHash.Net.sln
+      - run: dotnet build SemHash.Net.sln -c Release --no-restore
+      - run: dotnet test SemHash.Net.sln -c Release --no-build
+      - run: dotnet format SemHash.Net.sln --verify-no-changes --no-restore
+      - uses: actions/upload-artifact@v7
+        with:
+          name: native-${{ matrix.rid }}
+          path: native-assets/**
+  pack:
+    needs: build-test
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: native-*
+          merge-multiple: true
+          path: native-assets
+      - run: dotnet build SemHash.Net.sln -c Release
+      - run: dotnet pack SemHash.Net.sln -c Release --no-build -o artifacts
+      - uses: actions/upload-artifact@v7
+        with:
+          name: packages
+          path: artifacts/*

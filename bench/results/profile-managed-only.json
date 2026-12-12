@@ -1,0 +1,281 @@
+{
+  "runtime": ".NET 10.0.16",
+  "vector128": true,
+  "vector256": true,
+  "vector512": false,
+  "count": 2048,
+  "dimension": 64,
+  "description": "Instrumented wall-clock/managed allocations; backend time includes wrapper/native work. Build also includes disposal. Two warmups, five measured repetitions.",
+  "samples": [
+    {
+      "backend": "usearch",
+      "stage": "build",
+      "elapsed_ms": 230.2981,
+      "allocated_bytes": 5066752,
+      "backend_ms": 227.4832,
+      "backend_allocated_bytes": 392,
+      "backend_calls": 1
+    },
+    {
+      "backend": "usearch",
+      "stage": "self",
+      "elapsed_ms": 196.5615,
+      "allocated_bytes": 3465680,
+      "backend_ms": 193.8387,
+      "backend_allocated_bytes": 1633168,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "usearch",
+      "stage": "cross",
+      "elapsed_ms": 27.9391,
+      "allocated_bytes": 807672,
+      "backend_ms": 27.066300000000002,
+      "backend_allocated_bytes": 209296,
+      "backend_calls": 254
+    },
+    {
+      "backend": "usearch",
+      "stage": "build",
+      "elapsed_ms": 191.8753,
+      "allocated_bytes": 5066752,
+      "backend_ms": 188.8127,
+      "backend_allocated_bytes": 392,
+      "backend_calls": 1
+    },
+    {
+      "backend": "usearch",
+      "stage": "self",
+      "elapsed_ms": 155.4964,
+      "allocated_bytes": 3465680,
+      "backend_ms": 153.23790000000025,
+      "backend_allocated_bytes": 1633168,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "usearch",
+      "stage": "cross",
+      "elapsed_ms": 20.6449,
+      "allocated_bytes": 807672,
+      "backend_ms": 20.097600000000007,
+      "backend_allocated_bytes": 209296,
+      "backend_calls": 254
+    },
+    {
+      "backend": "usearch",
+      "stage": "build",
+      "elapsed_ms": 160.3488,
+      "allocated_bytes": 5066752,
+      "backend_ms": 158.2505,
+      "backend_allocated_bytes": 392,
+      "backend_calls": 1
+    },
+    {
+      "backend": "usearch",
+      "stage": "self",
+      "elapsed_ms": 153.3952,
+      "allocated_bytes": 3465680,
+      "backend_ms": 151.32989999999992,
+      "backend_allocated_bytes": 1633168,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "usearch",
+      "stage": "cross",
+      "elapsed_ms": 21.5074,
+      "allocated_bytes": 807672,
+      "backend_ms": 20.93510000000001,
+      "backend_allocated_bytes": 209296,
+      "backend_calls": 254
+    },
+    {
+      "backend": "usearch",
+      "stage": "build",
+      "elapsed_ms": 161.5876,
+      "allocated_bytes": 5066752,
+      "backend_ms": 159.3048,
+      "backend_allocated_bytes": 392,
+      "backend_calls": 1
+    },
+    {
+      "backend": "usearch",
+      "stage": "self",
+      "elapsed_ms": 152.7761,
+      "allocated_bytes": 3465680,
+      "backend_ms": 150.77809999999997,
+      "backend_allocated_bytes": 1633168,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "usearch",
+      "stage": "cross",
+      "elapsed_ms": 21.5762,
+      "allocated_bytes": 807672,
+      "backend_ms": 20.846300000000014,
+      "backend_allocated_bytes": 209296,
+      "backend_calls": 254
+    },
+    {
+      "backend": "usearch",
+      "stage": "build",
+      "elapsed_ms": 162.516,
+      "allocated_bytes": 5066752,
+      "backend_ms": 159.8971,
+      "backend_allocated_bytes": 392,
+      "backend_calls": 1
+    },
+    {
+      "backend": "usearch",
+      "stage": "self",
+      "elapsed_ms": 156.6736,
+      "allocated_bytes": 3465680,
+      "backend_ms": 153.76120000000003,
+      "backend_allocated_bytes": 1633168,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "usearch",
+      "stage": "cross",
+      "elapsed_ms": 24.0306,
+      "allocated_bytes": 807672,
+      "backend_ms": 23.387200000000004,
+      "backend_allocated_bytes": 209296,
+      "backend_calls": 254
+    },
+    {
+      "backend": "hnsw",
+      "stage": "build",
+      "elapsed_ms": 342.9119,
+      "allocated_bytes": 275279576,
+      "backend_ms": 339.7994,
+      "backend_allocated_bytes": 270213216,
+      "backend_calls": 1
+    },
+    {
+      "backend": "hnsw",
+      "stage": "self",
+      "elapsed_ms": 85.6799,
+      "allocated_bytes": 7397968,
+      "backend_ms": 83.63540000000009,
+      "backend_allocated_bytes": 5565456,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "hnsw",
+      "stage": "cross",
+      "elapsed_ms": 12.2037,
+      "allocated_bytes": 1311608,
+      "backend_ms": 11.643799999999999,
+      "backend_allocated_bytes": 713232,
+      "backend_calls": 254
+    },
+    {
+      "backend": "hnsw",
+      "stage": "build",
+      "elapsed_ms": 320.1716,
+      "allocated_bytes": 275279240,
+      "backend_ms": 317.8441,
+      "backend_allocated_bytes": 270212880,
+      "backend_calls": 1
+    },
+    {
+      "backend": "hnsw",
+      "stage": "self",
+      "elapsed_ms": 83.6921,
+      "allocated_bytes": 7397968,
+      "backend_ms": 81.69560000000014,
+      "backend_allocated_bytes": 5565456,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "hnsw",
+      "stage": "cross",
+      "elapsed_ms": 13.2703,
+      "allocated_bytes": 1311608,
+      "backend_ms": 12.3796,
+      "backend_allocated_bytes": 713232,
+      "backend_calls": 254
+    },
+    {
+      "backend": "hnsw",
+      "stage": "build",
+      "elapsed_ms": 340.0595,
+      "allocated_bytes": 275279240,
+      "backend_ms": 337.5347,
+      "backend_allocated_bytes": 270212880,
+      "backend_calls": 1
+    },
+    {
+      "backend": "hnsw",
+      "stage": "self",
+      "elapsed_ms": 81.3431,
+      "allocated_bytes": 7397968,
+      "backend_ms": 79.39189999999994,
+      "backend_allocated_bytes": 5565456,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "hnsw",
+      "stage": "cross",
+      "elapsed_ms": 11.561,
+      "allocated_bytes": 1311608,
+      "backend_ms": 11.025199999999995,
+      "backend_allocated_bytes": 713232,
+      "backend_calls": 254
+    },
+    {
+      "backend": "hnsw",
+      "stage": "build",
+      "elapsed_ms": 275.5553,
+      "allocated_bytes": 275278136,
+      "backend_ms": 273.5144,
+      "backend_allocated_bytes": 270211776,
+      "backend_calls": 1
+    },
+    {
+      "backend": "hnsw",
+      "stage": "self",
+      "elapsed_ms": 82.6828,
+      "allocated_bytes": 7397968,
+      "backend_ms": 80.67930000000003,
+      "backend_allocated_bytes": 5565456,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "hnsw",
+      "stage": "cross",
+      "elapsed_ms": 11.5417,
+      "allocated_bytes": 1311608,
+      "backend_ms": 10.933100000000003,
+      "backend_allocated_bytes": 713232,
+      "backend_calls": 254
+    },
+    {
+      "backend": "hnsw",
+      "stage": "build",
+      "elapsed_ms": 276.7617,
+      "allocated_bytes": 275278136,
+      "backend_ms": 274.5434,
+      "backend_allocated_bytes": 270211776,
+      "backend_calls": 1
+    },
+    {
+      "backend": "hnsw",
+      "stage": "self",
+      "elapsed_ms": 90.6679,
+      "allocated_bytes": 7397968,
+      "backend_ms": 88.41410000000012,
+      "backend_allocated_bytes": 5565456,
+      "backend_calls": 1982
+    },
+    {
+      "backend": "hnsw",
+      "stage": "cross",
+      "elapsed_ms": 13.4994,
+      "allocated_bytes": 1311608,
+      "backend_ms": 12.835000000000012,
+      "backend_allocated_bytes": 713232,
+      "backend_calls": 254
+    }
+  ]
+}

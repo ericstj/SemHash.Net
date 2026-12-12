@@ -1,0 +1,79 @@
+{
+  "commit": "c9fb22432be95adfc471964c59dcf2ce7fe07dfd",
+  "model2vec": "0.11.0",
+  "numpy": "2.5.5",
+  "records": [
+    "cat",
+    "kitten",
+    "dog",
+    "cat",
+    "",
+    "unrecognized",
+    "HELLO world"
+  ],
+  "embeddings": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.9986178278923035,
+      0.052558835595846176,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.7071067690849304,
+      0.7071067690849304
+    ]
+  ],
+  "selected": [
+    "cat",
+    "dog",
+    "",
+    "unrecognized",
+    "HELLO world"
+  ],
+  "filtered": [
+    {
+      "record": "cat",
+      "duplicate_of": "cat",
+      "score": 1.0,
+      "exact": true
+    },
+    {
+      "record": "kitten",
+      "duplicate_of": "cat",
+      "score": 0.9986178278923035,
+      "exact": false
+    }
+  ]
+}
